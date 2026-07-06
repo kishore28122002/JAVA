@@ -1,0 +1,2 @@
+Name: kishore| Amount: 2000.0| Type: add transaction
+Name: kishore| Amount: 2000.0| Type: inc
